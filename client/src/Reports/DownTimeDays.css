@@ -1,0 +1,9 @@
+.daysChartDisplay{
+  display: flex;
+  justify-content: center;
+}
+
+.lineDowntimeChart{
+  justify-content: center;
+  display: flex;
+}

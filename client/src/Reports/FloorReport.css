@@ -1,0 +1,19 @@
+#floorReportGrid .e-grid .e-headercelldiv{
+  color: black;
+  font-weight: 500;
+  text-align: center;
+  font-size: 16px;
+  background-color:beige;
+}
+
+#floorReportGrid .e-grid .e-stackedheadercelldiv{
+  color: black;
+  font-weight:500;
+  text-align: center;
+  font-size: 16px;
+  background-color:beige;
+}
+
+#floorReportGrid .e-grid .e-row .e-rowcell{
+  font-size: 16px;
+}

@@ -1,0 +1,305 @@
+/*.LineEffReport{
+    background-color: rgb(0, 0, 0);
+   
+    color: white;
+}
+.header{
+  display: flex;
+  justify-content: space-evenly;
+}
+#LineEffRep.Selectionlable{
+    display: flex;
+    flex-direction: column;
+   
+}
+.HeaderThird{
+    
+    margin-left: 80px;
+}
+.chatdata{
+    margin-bottom: 150px;
+}
+
+.lines{
+    color: white;
+}
+.dropdowndia{
+  display: flex;
+  
+  justify-content: space-evenly;
+}
+.dropdown1{
+    margin-Top: 10px;
+}
+.dropdown2{
+    margin-Top: 10px;
+}
+.ddlelement2{
+    margin-Top: 35px;
+    /* font-size: 50px; 
+}
+.ddlelement4{
+    margin-Top: 35px;
+}
+.button_done{
+    font-size: 45px;
+    margin-right: 800px;
+    margin-bottom:100px ;
+    font-weight: bold;
+}*/
+
+
+
+/* media query */
+
+/* 1920x1080 (Full HD) specific styles */
+@media only screen and (min-width: 1920px) {
+  /* .LineEffReport {
+      font-size: 18px;
+      padding: 30px;
+    }
+  
+    .header h1 {
+      font-size: 50px;
+    }
+  
+    .header2 h1 {
+      font-size: 60px;
+    }
+  
+    .Selectionlable h1 {
+      font-size: 35px;
+    }
+  
+    .header, .header1 {
+      display: flex;
+      justify-content: space-between;
+    }
+  
+    .chartdata {
+      margin-bottom: 60px;
+    } */
+
+
+  .LineEffReport {
+    background-color: rgb(0, 0, 0);
+    /* height: 100vh; */
+    color: white;
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 30px;
+  }
+
+
+  #LineEffRep .Selectionlable {
+    display: flex;
+    justify-content: space-evenly;
+    color: "white";
+    margin-top: "50px"
+      /* color: blue; */
+  }
+
+  .Selectionlable .hrday {
+    font-size: 25px;
+  }
+
+  .Selectionlable .endsam {
+    font-size: 25px;
+    color: rgb(248, 126, 4);
+  }
+
+  .Selectionlable .samstyle {
+    font-size: 25px;
+  }
+
+  #LineEffRep .Header {
+    display: flex;
+    justify-content: "space-evenly";
+    margin-right: 100px;
+  }
+
+  #LineEffRep .Header .Effhrday {
+    font-size: 25px;
+    margin-left: 100px;
+  }
+
+  .chatdata {
+    /* margin-bottom: 150px; */
+    /* margin-left: 100px; */
+    /* padding-right: 30px; */
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .lines {
+    color: white;
+  }
+
+  .dropdowndia {
+    display: flex;
+    justify-content: space-evenly;
+  }
+
+  .dropdown1 {
+    margin-Top: 10px;
+  }
+
+  .dropdown2 {
+    margin-Top: 10px;
+  }
+
+  .ddlelement2 {
+    margin-Top: 20px;
+    /* font-size: 50px; */
+  }
+
+  .ddlelement4 {
+    margin-Top: 20px;
+  }
+
+  .button_done {
+    font-size: 40px;
+    margin-right: 700px;
+    margin-bottom: 100px;
+    font-weight: bold;
+  }
+
+  /* .chatdata .charts{
+    font-size: 500px;
+  }*/
+  .e-chart .e-axis-label {
+    font-size: 50px !important;
+    color: rgb(83, 20, 20) !important;
+  }
+
+}
+
+/* 3840x2160 (4K) specific styles */
+@media only screen and (min-width: 3840px) {
+  /* .LineEffReport {
+      font-size: 24px;
+      padding: 40px;
+    }
+  
+    .header h1 {
+      font-size: 70px;
+    }
+  
+    .header2 h1 {
+      font-size: 80px;
+    }
+  
+    .Selectionlable h1 {
+      font-size: 45px;
+    }
+  
+    .chartdata {
+      margin-bottom: 80px;
+    } */
+
+  .LineEffReport {
+    background-color: rgb(0, 0, 0);
+    /* height: 100vh; */
+    color: white;
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 30px;
+  }
+
+
+  #LineEffRep .Selectionlable {
+    display: flex;
+    justify-content: space-between;
+    color: "white";
+    margin-top: "50px"
+      /* color: blue; */
+  }
+
+  .Selectionlable .hrday {
+    font-size: 25px;
+  }
+
+  .Selectionlable .endsam {
+    font-size: 25px;
+    color: white;
+  }
+
+  .Selectionlable .samstyle {
+    font-size: 25px;
+  }
+
+  #LineEffRep .Header {
+    display: flex;
+    justify-content: "space-evenly";
+    margin-right: 100px;
+    margin-bottom: 60px;
+  }
+
+  #LineEffRep .Header .Effhrday {
+    font-size: 25px;
+    margin-left: 100px;
+  }
+
+  /* .chatdata {
+      margin-bottom: 150px;
+      margin-left: 100px;
+    } */
+
+  .lines {
+    color: white;
+  }
+
+  .dropdowndia {
+    display: flex;
+    justify-content: space-evenly;
+  }
+
+  .dropdown1 {
+    margin-Top: 10px;
+  }
+
+  .dropdown2 {
+    margin-Top: 10px;
+  }
+
+  .ddlelement2 {
+    margin-Top: 20px;
+    /* font-size: 50px; */
+  }
+
+  .ddlelement4 {
+    margin-Top: 20px;
+  }
+
+  .button_done {
+    font-size: 40px;
+    margin-right: 700px;
+    margin-bottom: 100px;
+    font-weight: bold;
+  }
+
+}
+
+.gridLines .e-grid .e-headercell{
+  background-color: rgb(0, 0, 0) !important;
+}
+
+.gridLines .e-grid .e-headercell .e-headertext{
+  text-align: center !important;
+  font-size: 28px !important;
+  color: rgb(255, 0, 4);
+  /* background-color: aqua !important; */
+}
+
+.gridLines .e-grid .e-rowcell {
+  font-size: 28px !important; 
+  background-color: rgb(0, 0, 0) !important;
+  color: white !important;
+  padding: 15px; 
+}

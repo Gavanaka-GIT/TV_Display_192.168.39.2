@@ -1,0 +1,47 @@
+#tvDispDownTimeRpt .e-grid .e-headercell {
+  background-color: lightskyblue;
+}
+
+#tvDispDownTimeRpt .e-grid .e-headercelldiv {
+  font-size: 40px;
+  color: black;
+  padding: 0px;
+  padding-top: 15px;
+  border: 0px;
+  text-align: center;
+  background-color:lightskyblue;
+}
+
+#tvDispDownTimeRpt .e-grid .e-row .e-rowcell{
+  font-size: 40px;
+  /* font-weight: bold; */
+}
+
+#tvDispDownTimeRpt.e-grid .e-headercelldiv{
+  height:45px !important; 
+}
+
+
+#pcDispDownTimeRpt .e-grid .e-headercell {
+  background-color: lightskyblue;
+}
+
+#pcDispDownTimeRpt .e-grid .e-headercelldiv {
+  font-size: 16px;
+  color: black;
+  padding: 0px;
+  padding-top: 5px;
+  border: 0px;
+  text-align: center;
+  background-color:lightskyblue;
+}
+
+#pcDispDownTimeRpt .e-grid .e-row .e-rowcell{
+  font-size: 16px;
+  /* font-weight: bold; */
+}
+
+#pcDispDownTimeRpt.e-grid .e-headercelldiv{
+  height:20px !important; 
+}
+

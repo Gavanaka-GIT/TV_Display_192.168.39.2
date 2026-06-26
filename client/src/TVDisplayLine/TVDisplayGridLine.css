@@ -1,0 +1,180 @@
+@import "../../node_modules/@syncfusion/ej2-base/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-buttons/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-calendars/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-dropdowns/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-grids/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-icons/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-inputs/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-lists/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-navigations/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-popups/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-react-buttons/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-react-dropdowns/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-react-grids/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-react-inputs/styles/material.css";
+@import "../../node_modules/@syncfusion/ej2-splitbuttons/styles/material.css";
+
+.e-grid .e-headercell {
+  background-color: beige;
+}
+
+#tvDispGrid .e-grid .e-headercelldiv {
+  font-size: x-large;
+  color: black;
+  padding: 0px;
+  border: 0px;
+  text-align: center;
+  background-color:beige;
+}
+
+#tvDispGrid .e-grid .e-row .e-rowcell{
+  font-size: 40px;
+  font-weight: bold;
+}
+
+/* #tvDispGrid .e-grid .e-tbar-btn-text{
+  font-size: 20px !important; 
+} */
+
+#tvDispGrid.e-grid .e-headercelldiv{
+  height:30px !important; 
+}
+
+/* #tvDispGrid .e-grid .e-columnheader{
+  height:55px
+} */
+
+#tvDispGridShift .e-grid .e-headercelldiv {
+  color: black;
+  font-weight: bold;
+  text-align: center;
+  background-color:beige;
+}
+
+#tvDispGridShift .e-grid .e-row .e-rowcell{
+  font-size: 30px;
+  font-weight:bold;
+}
+
+#tvDispGridFull .e-grid .e-headercelldiv {
+  color: black;
+  font-weight: bold;
+  text-align: center;
+  background-color:beige;
+}
+
+#tvDispGridFull .e-grid .e-row .e-rowcell{
+  font-size: 22px;
+  font-weight:bold;
+}
+
+#tvDispGridFull2 .e-grid .e-headercelldiv {
+  color: black;
+  font-weight: bold;
+  text-align: center;
+  background-color:beige;
+}
+
+#tvDispGridFull2 .e-grid .e-row .e-rowcell{
+  font-size: 22px;
+  font-weight:bold;
+}
+
+
+.headerClass{
+  display: flex;
+}
+
+.lineNameClass{
+  width: 750px;
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-between; 
+}
+.buttons .pieChart{
+    /* background-color: yellow; */
+    height: fit-content;
+    margin-top: 30px;
+    margin-right: 10px;
+}
+
+.e-dialogCharts {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 110px;
+}
+
+#TVDisplayLinedia{
+  max-height: 1000px !important;
+}
+
+#TVDisplayLinedia header{
+   background-color: none;
+}
+
+.e-dialog .e-footer-content {
+  padding: 8px;
+}
+
+.e-dialog .e-dlg-header {
+  display: block;
+  font-size: 24px;
+  font-weight: bolder;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-user-select: none;
+  user-select: none;
+  margin-top: 10px;
+  vertical-align: top;
+  white-space: nowrap;
+  text-align:center;
+  background-color: white !important;
+  margin-left:750px;
+  width: fit-content !important;
+  color: rgb(43, 129, 7);
+  
+}
+
+/* #tvDispGridFull2 {
+  background-color:rgb(0, 0, 0);
+  color: white;
+} */
+
+/* #tvDispGridFull2 .e-grid .e-toolbar {
+  background-color: rgb(0, 0, 0);
+  color: white;
+  border-top: rgb(0, 0, 0);
+  border-left:rgb(0,0,0) ;
+  border-right:rgb(0,0,0) ;
+} */
+/* #tvDispGridFull2 .e-grid .e-toolbar{
+  color: white;
+} */
+
+/* .e-grid .e-toolbar */
+
+/* #tvDispGridFull2 .e-grid {
+  background-color: rgb(0, 0, 0);
+  color: white;
+} */
+/* #tvDispGridFull2 .e-grid .e-table{
+  background-color: rgb(0, 0, 0);
+  color: white;
+  border: none;
+  font-weight: 200 !important;
+  font-size: 16px;
+} */
+/* #tvDispGridFull2 .e-grid .e-rowcell:not(.e-editedbatchcell):not(.e-updatedtd){
+  color: white;
+} */
+
+/* #tvDispGridFull2 .e-ddl.e-input-group .e-input-group-icon,.e-ddl.e-input-group.e-control-wrapper .e-input-group-icon:hover {
+  color: #fbfbfb;
+  font-size: 13px; 
+} */
+/* #tvDispGridFull2  */
+
+
+
